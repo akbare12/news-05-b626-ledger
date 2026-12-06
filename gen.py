@@ -171,14 +171,14 @@ for num, kick, head, body, why, label, kind, sky, gnd in HEROES:
     hy += 134
 
 # ---- world map ----
-d.rectangle([656, 198, 1010, 362], fill=(196, 220, 232), outline=LINE)
-d.text((666, 204), "WHERE IT HAPPENED", font=F(BOLD, 13), fill=TEAL)
-land = [(672, 238, 726, 286), (712, 292, 748, 338), (792, 232, 838, 268), (800, 272, 844, 330),
-        (846, 228, 952, 282), (906, 296, 962, 332), (700, 226, 760, 244)]
+d.rectangle([656, 428, 1010, 592], fill=(196, 220, 232), outline=LINE)
+d.text((666, 434), "WHERE IT HAPPENED", font=F(BOLD, 13), fill=TEAL)
+land = [(672, 468, 726, 516), (712, 522, 748, 568), (792, 462, 838, 498), (800, 502, 844, 560),
+        (846, 458, 952, 512), (906, 526, 962, 562), (700, 456, 760, 474)]
 for x0, y0, x1, y1 in land:
     d.rounded_rectangle([x0, y0, x1, y1], 16, fill=(148, 184, 130), outline=(110, 150, 96))
-pins = {1: (796, 300), 2: (852, 244), 3: (934, 268), 4: (872, 272), 5: (706, 262), 6: (884, 284),
-        7: (898, 266), 8: (742, 252), 9: (858, 252), 10: (878, 280), 11: (890, 278), 12: (896, 238), 13: (864, 266)}
+pins = {1: (802, 526), 2: (852, 474), 3: (934, 498), 4: (866, 508), 5: (706, 492), 6: (888, 520),
+        7: (902, 492), 8: (742, 482), 9: (858, 482), 10: (876, 516), 11: (894, 512), 12: (896, 468), 13: (862, 498)}
 for n, (px, py) in pins.items():
     d.ellipse([px - 9, py - 9, px + 9, py + 9], fill=RED, outline=(255, 255, 255), width=1)
     d.text((px, py), str(n), font=F(BOLD, 9), fill=(255, 255, 255), anchor="mm")
@@ -190,9 +190,9 @@ ALSO_R = [
     (20, "Kaniv dam hit, traffic closed", "CLAIM"), (21, "Reko Diq: ~24-30 hostages incl. foreigners", "REPORTED"),
     (22, "950+ people secured at Reko Diq mine", "REPORTED"),
 ]
-d.rectangle([656, 370, 1010, 592], fill=TEAL)
-d.text((668, 378), "ALSO TODAY", font=F(BOLD, 15), fill=GOLD)
-ay = 402
+d.rectangle([656, 198, 1010, 420], fill=TEAL)
+d.text((668, 206), "ALSO TODAY", font=F(BOLD, 15), fill=GOLD)
+ay = 230
 for n, txt, label in ALSO_R:
     d.text((668, ay), f"{n}.", font=F(BOLD, 12), fill=GOLD)
     d.text((694, ay), txt, font=F(SANS, 12), fill=(252, 249, 240))
